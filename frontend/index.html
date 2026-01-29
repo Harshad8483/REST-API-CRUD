@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Complaint & Service Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>🏛️ Smart Complaint & Service Portal</h1>
+    <p class="subtitle">Citizen Services for a Smarter City</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- LEFT: Complaint Form -->
+    <section class="form-section">
+      <h2>Register a Complaint</h2>
+
+      <input id="name" type="text" placeholder="Citizen Name" required>
+
+      <select id="category">
+        <option value="Road">Road</option>
+        <option value="Water">Water</option>
+        <option value="Electricity">Electricity</option>
+      </select>
+
+      <textarea
+        id="description"
+        placeholder="Describe your issue clearly"
+      ></textarea>
+
+      <button onclick="createComplaint()">Submit Complaint</button>
+    </section>
+
+    <!-- RIGHT: Complaints List -->
+    <section class="list-section">
+      <h2>📋 Active Complaints</h2>
+      <div id="list"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © 2026 Smart City Services · Developed by Harshad
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
